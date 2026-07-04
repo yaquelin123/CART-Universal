@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+customtkinter
+Pillow
+matplotlib
+networkx
